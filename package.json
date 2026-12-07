@@ -30,13 +30,13 @@
     "xstate": "5.33.3"
   },
   "devDependencies": {
-    "@babel/core": "7.29.7",
+    "@babel/core": "7.29.13",
     "@babel/preset-env": "7.29.7",
     "@babel/preset-react": "7.29.7",
-    "@storybook/addon-links": "10.6.5",
-    "@storybook/react-vite": "10.6.5",
+    "@storybook/addon-links": "10.6.6",
+    "@storybook/react-vite": "10.6.6",
     "@testing-library/react": "16.3.3",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.2.1",
     "autoprefixer": "10.6.2",
     "babel-jest": "30.5.2",
     "babel-plugin-react-compiler": "1.0.0",
@@ -44,7 +44,7 @@
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",
-    "globals": "17.13.0",
+    "globals": "17.14.0",
     "husky": "9.1.7",
     "jest": "30.5.2",
     "jest-environment-jsdom": "30.5.2",
@@ -52,10 +52,10 @@
     "postcss": "8.5.32",
     "prettier": "3.9.10",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "storybook": "10.6.5",
+    "storybook": "10.6.6",
     "tailwindcss": "3.4.19",
-    "vite": "8.3.5",
-    "wrangler": "4.156.1"
+    "vite": "8.3.6",
+    "wrangler": "4.158.0"
   },
   "lint-staged": {
     "*.{js,jsx}": [
